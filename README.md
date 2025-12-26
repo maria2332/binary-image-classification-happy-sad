@@ -18,6 +18,20 @@
   <img src="https://img.shields.io/badge/Classes-Happy%20%7C%20Sad-yellow?style=for-the-badge"/>
 </p>
 
+<p align="center">
+  <a href="https://deepwiki.com/maria2332/binary-image-classification-happy-sad" target="_blank">
+    <img src="https://img.shields.io/badge/DeepWiki-Documentation-purple?style=for-the-badge"/>
+  </a>
+</p>
+
+---
+
+## 📚 Project Documentation (External)
+
+An automatically generated documentation view of this repository is available via DeepWiki:
+
+👉 https://deepwiki.com/maria2332/binary-image-classification-happy-sad
+
 ---
 
 ## 📌 Project Overview
